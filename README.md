@@ -9,6 +9,8 @@ with validation and human review in the loop.
   (TypeScript, live site, admin panel, POS integration)
 - [psychology](https://github.com/Drikkii/psychology): website for a private psychologist,
   static HTML plus own admin panel
+- [ckclassic](https://github.com/Drikkii/ckclassic): corporate site and catalog for a furniture factory
+  (PHP, MySQL, admin panel, WebP image pipeline)
 
 ## Stack
 TypeScript, JavaScript, React, Node.js, SQLite
