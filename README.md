@@ -14,5 +14,10 @@ with validation and human review in the loop.
 TypeScript, JavaScript, React, Node.js, Anthropic API (structured outputs,
 tool use), SQLite
 
+## How I work
+I build with AI coding tools every day: Claude Code, Cursor, OpenAI Codex
+and other popular assistants. I use them for speed, but I review the code,
+write tests and own the result.
+
 ## Contact
 LinkedIn: coming soon
