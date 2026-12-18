@@ -11,8 +11,8 @@ with validation and human review in the loop.
   (private repository)
 
 ## Stack
-TypeScript, JavaScript, React, Node.js, Anthropic API (structured outputs,
-tool use), SQLite
+TypeScript, JavaScript, React, Node.js, SQLite
+LLM APIs: Anthropic (structured outputs, tool use), OpenAI and other providers
 
 ## How I work
 I build with AI coding tools every day: Claude Code, Cursor, OpenAI Codex
