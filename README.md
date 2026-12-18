@@ -1,0 +1,18 @@
+# Pavel
+Full-stack JS/TS developer. I build AI-powered products on top of LLM APIs,
+with validation and human review in the loop.
+
+## Selected projects
+- [invoice-ai-extractor](https://github.com/Drikkii/invoice-ai-extractor): LLM extraction
+  of Russian invoices (UPD, TORG-12) with deterministic checks in code, Excel and XML output
+- Ordering site for a street-food chain: TypeScript, live site, admin panel, POS integration
+  (private repository)
+- Website for a private psychologist: static HTML plus own admin panel
+  (private repository)
+
+## Stack
+TypeScript, JavaScript, React, Node.js, Anthropic API (structured outputs,
+tool use), SQLite
+
+## Contact
+LinkedIn: coming soon
