@@ -13,7 +13,7 @@ with validation and human review in the loop.
   (PHP, MySQL, admin panel, WebP image pipeline)
 
 ## Stack
-TypeScript, JavaScript, React, Node.js, SQLite
+TypeScript, JavaScript, React, Node.js, SQLite  
 LLM APIs: Anthropic (structured outputs, tool use), OpenAI and other providers
 
 ## How I work
