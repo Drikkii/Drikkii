@@ -22,4 +22,4 @@ and other popular assistants. I use them for speed, but I review the code,
 write tests and own the result.
 
 ## Contact
-LinkedIn: coming soon
+LinkedIn: [linkedin.com/in/pavel-chevychelov](https://www.linkedin.com/in/pavel-chevychelov/)
